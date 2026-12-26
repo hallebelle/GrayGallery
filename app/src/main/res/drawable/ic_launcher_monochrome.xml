@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- cover and spine -->
+    <path
+        android:pathData="M28,40 L50,52 L50,80 L28,68 Z M58,52 L80,40 L80,68 L58,80 Z M50,52 Q54,50 58,52 M50,80 Q54,82 58,80"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- pages -->
+    <path
+        android:pathData="M33,42 L35,33 Q45,35 54,49 Q63,35 73,33 L75,42 M42,35 L44,28 Q51,33 54,44 Q57,33 64,28 L66,35"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- label and spine marks -->
+    <path
+        android:pathData="M63,57 L74,51 L74,56 L63,62 Z M54,57 L54,68 M54,73 L54,75"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
